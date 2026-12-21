@@ -6,8 +6,6 @@ This file provides guidance to Claude Code when working with code in this reposi
 
 A personal book library: a Go server (`forage-server`) that serves a PWA and its API. The PWA is the only interface; it's used mostly from an iPhone and works offline. There is no CLI, TUI or Claude skill (removed November 2026; recreate from git history if ever needed).
 
-The original plan document for the rework, with its decisions and phase history, is `.mull/matters/e140-*.md`.
-
 ## Build Commands
 
 ```bash

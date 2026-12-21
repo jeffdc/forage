@@ -7,3 +7,11 @@ coverage.html
 /forage-backup-*.db
 /.impeccable/mocks/
 /.impeccable/review/
+
+# Local agent and editor state
+.claude/
+.expert/
+.worktrees/
+.DS_Store
+/.impeccable/hook.cache.json
+/.impeccable/questions/
